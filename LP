@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html class="light" lang="ja"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>株式会社メック - ETCコーポレートカード</title>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#F26522",
+                        "primary-dark": "#D94E10",
+                        "secondary": "#5a6b7c",
+                        "accent": "#FFC107",
+                        "background-light": "#F3F4F6",
+                        "background-dark": "#1F2937",
+                        "gray-custom": "#4B5563"
+                    },
+                    fontFamily: {
+                        "display": ["Noto Sans JP", "sans-serif"],
+                        "sans": ["Noto Sans JP", "sans-serif"],
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.375rem",
+                        "md": "0.375rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        .cta-gradient {
+            background: linear-gradient(135deg, #F26522 0%, #D94E10 100%);
+        }
+        .cta-button {
+            background: linear-gradient(to bottom, #F26522, #D94E10);
+            box-shadow: 0 4px 6px rgba(242, 101, 34, 0.3);
+        }
+        .cta-button:hover {
+            background: linear-gradient(to bottom, #FF8040, #F26522);
+            transform: translateY(-1px);
+        }
+        .text-gradient-orange {
+             background: linear-gradient(to right, #F26522, #FF8040);
+             -webkit-background-clip: text;
+             -webkit-text-fill-color: transparent;
+        }
+        .fv-split-overlay {
+            background: linear-gradient(90deg, rgba(17,24,39,0.95) 0%, rgba(17,24,39,0.85) 40%, rgba(17,24,39,0.4) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-gray-800 dark:text-gray-100 font-sans min-h-screen flex flex-col overflow-x-hidden">
+<div class="relative flex flex-col w-full h-full">
+<header class="sticky top-0 z-50 w-full bg-white/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-gray-200 dark:border-gray-700 shadow-sm">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<div class="flex-shrink-0 flex items-center gap-3">
+<div class="size-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl">commute</span>
+</div>
+<div>
+<h2 class="text-gray-900 dark:text-white text-lg font-extrabold tracking-tight leading-none">株式会社メック</h2>
+<span class="text-xs text-gray-500 font-medium uppercase tracking-wider">MEK.co.,ltd</span>
+</div>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-bold transition-colors" href="#merit">特徴</a>
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-bold transition-colors" href="#comparison">カード比較</a>
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-bold transition-colors" href="#flow">導入の流れ</a>
+<a class="text-gray-700 dark:text-gray-300 hover:text-primary dark:hover:text-primary text-sm font-bold transition-colors" href="#company">会社概要</a>
+</nav>
+<div class="flex items-center gap-4">
+<a class="hidden lg:flex items-center gap-2 text-gray-800 dark:text-white font-bold text-sm px-4 py-2 hover:bg-gray-100 dark:hover:bg-gray-800 rounded-lg transition-colors" href="tel:086-242-1234">
+<span class="material-symbols-outlined text-primary text-[20px]">call</span>
+                        086-242-1234
+                    </a>
+<a class="flex items-center justify-center cta-button text-white text-sm font-bold h-10 px-6 rounded-lg transition-all" href="#contact">
+                        問い合わせてみる
+                    </a>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<div class="@container">
+<div class="relative w-full min-h-[600px] lg:h-[700px] flex items-center overflow-hidden">
+<div class="absolute inset-0 flex flex-col lg:flex-row">
+<div class="relative w-full h-1/2 lg:h-full lg:w-1/2">
+<div class="absolute inset-0 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgkOxxTus85NFc0gPc2YFHE3C3CjuozFzVkmyIHR5bKGvf2HjBOeU9tZcOCVAPnCZqceNQDKn-RgEWZhL7r05OafJyf9yjxNUcOQe2bJjs_uusHDPn0Xxm1Pk9MTsFwu13nskxRB4KTuFTMIhGTqKGIKKPwHq0FATBSqXx3tXSiTs3SOP0C2ybTkjq6XXmSVzoaS0AXlNgxqDqFtuICzJRlcOHsWNnz7mPTmtAG9LszXdmAmH-dvTY2NTfS64iLGAhIjWB0hU8h7U");'></div>
+</div>
+<div class="relative w-full h-1/2 lg:h-full lg:w-1/2">
+<div class="absolute inset-0 bg-cover bg-center" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBACj0vHNQ2RK5wowaua-ZI0UKqZrA71d-F9GkVeu4CyeBrnvMVmj19sdSaVByMgwe-jvYOMCLHwWM5ottBzp8ASAtu5YIpSzr-0gU6iUl1xYCWIrtdKZR6Vl-8XgeGpjflTPQprPym8YE1zFwt8xXgd41e46rK7n5YGtBVhzngi326XlPq6wv42BcqC7uJ2cCGxWPAfc_wuLz5P5SEFehLMChOTcFhs5Xzx199UmY2qxREMASaoYzsblZumqGwgFpt6sAOUDamCdM");'></div>
+<div class="absolute inset-0 bg-primary/10 mix-blend-overlay"></div>
+</div>
+</div>
+<div class="absolute inset-0 fv-split-overlay"></div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 w-full">
+<div class="flex flex-col gap-6 max-w-3xl">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary text-white w-fit font-bold shadow-lg border border-orange-400">
+<span class="material-symbols-outlined text-lg">verified</span>
+<span class="text-sm">法人・個人事業主様限定</span>
+</div>
+<h1 class="text-white text-4xl sm:text-5xl lg:text-7xl font-black leading-tight tracking-tight drop-shadow-2xl">
+                            高速道路料金の<br/>
+<span class="text-primary">最大40％の割引！</span>
+</h1>
+<p class="text-gray-100 text-lg sm:text-2xl font-bold leading-relaxed max-w-2xl drop-shadow-md border-l-4 border-primary pl-5 mt-4">
+                            ETCコーポレートカードなら、最大割引率が大幅アップ。<br/>
+                            物流・運送業界の経費削減を株式会社メックが強力にサポート。
+                        </p>
+<div class="flex flex-col sm:flex-row gap-5 mt-8">
+<a class="flex items-center justify-center h-16 px-12 cta-button text-white text-xl font-bold rounded-lg shadow-2xl transition-all transform hover:scale-[1.03]" href="#contact">
+<span class="material-symbols-outlined mr-3 text-2xl">mail</span>
+                                今すぐ問い合わせてみる
+                            </a>
+</div>
+<div class="flex flex-wrap items-center gap-6 mt-8 text-white/95 text-base font-bold">
+<div class="flex items-center gap-2 bg-black/30 backdrop-blur-sm px-4 py-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                                見積もり無料
+                            </div>
+<div class="flex items-center gap-2 bg-black/30 backdrop-blur-sm px-4 py-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                                スピーディーな審査
+                            </div>
+<div class="flex items-center gap-2 bg-black/30 backdrop-blur-sm px-4 py-2 rounded-lg">
+<span class="material-symbols-outlined text-primary">check_circle</span>
+                                全国対応可能
+                            </div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark py-24 px-4 sm:px-6 lg:px-8" id="merit">
+<div class="max-w-[1280px] mx-auto">
+<div class="text-center mb-16">
+<span class="text-primary font-bold tracking-wider uppercase">Our Merits</span>
+<h2 class="text-gray-900 dark:text-white text-3xl sm:text-4xl font-black mt-2">株式会社メックが選ばれる3つの理由</h2>
+<p class="text-gray-500 mt-4 text-lg">ETCコーポレートカードの導入で、御社のビジネスを強力にバックアップします。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-white shadow-xl shadow-gray-200/50 dark:shadow-none hover:shadow-2xl hover:shadow-gray-300/50 transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-9xl text-primary">percent</span>
+</div>
+<div class="w-16 h-16 rounded-xl bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-4xl">trending_down</span>
+</div>
+<div>
+<h3 class="text-gray-900 dark:text-white text-xl font-bold mb-3">最大割引率の適用</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                    NEXCOの大口・多頻度割引制度を利用可能。一般のETCカードと比較して、利用額に応じた大幅な割引が適用され、経費削減に大きく貢献します。
+                                </p>
+</div>
+</div>
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-white shadow-xl shadow-gray-200/50 dark:shadow-none hover:shadow-2xl hover:shadow-gray-300/50 transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-9xl text-primary">receipt_long</span>
+</div>
+<div class="w-16 h-16 rounded-xl bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-4xl">description</span>
+</div>
+<div>
+<h3 class="text-gray-900 dark:text-white text-xl font-bold mb-3">経理業務の簡素化</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                    ご利用明細書には、車両ごとの走行記録が詳細に記載されます。領収書の整理や仕分け作業が不要になり、経理担当者様の負担を大幅に軽減します。
+                                </p>
+</div>
+</div>
+<div class="group flex flex-col gap-6 p-8 rounded-2xl border border-gray-100 dark:border-gray-800 bg-white shadow-xl shadow-gray-200/50 dark:shadow-none hover:shadow-2xl hover:shadow-gray-300/50 transition-all duration-300 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-10 transition-opacity">
+<span class="material-symbols-outlined text-9xl text-primary">support_agent</span>
+</div>
+<div class="w-16 h-16 rounded-xl bg-orange-50 dark:bg-orange-900/20 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-4xl">handshake</span>
+</div>
+<div>
+<h3 class="text-gray-900 dark:text-white text-xl font-bold mb-3">専門スタッフによるサポート</h3>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                                    導入前のシミュレーションから、運用中のトラブル対応まで、専門知識を持ったスタッフが親身にサポート。初めての導入でも安心してお任せください。
+                                </p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-gray-900 py-24 px-4 sm:px-6 lg:px-8" id="comparison">
+<div class="max-w-[1100px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-gray-900 dark:text-white text-3xl font-black">一般カードとコーポレートカードの比較</h2>
+<p class="text-gray-500 mt-4 text-lg">利用頻度が高い法人様ほど、ETCコーポレートカードがお得になります。</p>
+</div>
+<div class="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700 overflow-hidden">
+<div class="grid grid-cols-1 md:grid-cols-12 divide-y md:divide-y-0 md:divide-x divide-gray-200 dark:divide-gray-700">
+<div class="hidden md:flex flex-col md:col-span-3 bg-gray-50 dark:bg-gray-900/50">
+<div class="h-48 flex items-center px-6 font-bold text-gray-400 border-b border-gray-200 dark:border-gray-700">カードイメージ</div>
+<div class="h-28 flex items-center px-6 font-bold text-gray-700 dark:text-gray-300 border-b border-gray-200 dark:border-gray-700">割引制度</div>
+<div class="h-28 flex items-center px-6 font-bold text-gray-700 dark:text-gray-300 border-b border-gray-200 dark:border-gray-700">車両限定</div>
+<div class="h-28 flex items-center px-6 font-bold text-gray-700 dark:text-gray-300 border-b border-gray-200 dark:border-gray-700">利用明細</div>
+<div class="h-28 flex items-center px-6 font-bold text-gray-700 dark:text-gray-300">おすすめ</div>
+</div>
+<div class="md:col-span-4 flex flex-col">
+<div class="h-48 p-6 flex flex-col justify-center items-center border-b border-gray-200 dark:border-gray-700">
+<img alt="General ETC Card" class="w-full max-w-[180px] shadow-md rounded-lg mb-3 object-contain" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlrqdMHUPhTCYY6ccEo0lGhFvg7D_dokJyl4GwhK9FTXFft_qEUbbX6Czv-4koWKvc2XUN_G6_CxSsbTXa2ppNc5O-s6qcwfZGMni0uEM71yOaojXzz5eOrZLCNJQHWtF-CgjEeLPPN2YXQF0ZVYD1j40QptsawnbTBGXKMpJD1m-jF1oFZ2qf62Ge3z5443s6x0tGsSXvcmCUgl78EgH7dDcjwwGzCVc24rPNS1qB7WUXZACpet6uFlGj6OtZZOq7fIl6RDR89qI"/>
+<h3 class="text-lg font-bold text-gray-600 dark:text-gray-400">一般ETCカード</h3>
+</div>
+<div class="flex flex-col">
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start border-b border-gray-200 dark:border-gray-700">
+<span class="md:hidden text-xs font-bold text-gray-400 mb-1">割引制度</span>
+<p class="text-sm text-center md:text-left">マイレージ割引<br/>平日朝夕割引など</p>
+</div>
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start border-b border-gray-200 dark:border-gray-700">
+<span class="md:hidden text-xs font-bold text-gray-400 mb-1">車両限定</span>
+<p class="text-sm text-center md:text-left">なし<br/><span class="text-xs text-gray-500">（複数車両で使い回し可）</span></p>
+</div>
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start border-b border-gray-200 dark:border-gray-700">
+<span class="md:hidden text-xs font-bold text-gray-400 mb-1">利用明細</span>
+<p class="text-sm text-center md:text-left">カード会社発行の<br/>標準的な明細書</p>
+</div>
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start">
+<span class="md:hidden text-xs font-bold text-gray-400 mb-1">おすすめ</span>
+<p class="text-sm text-gray-500 text-center md:text-left font-medium">利用頻度が低い企業様<br/>車両が特定されていない場合</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 flex flex-col bg-orange-50/40 dark:bg-orange-900/10 relative">
+<div class="absolute top-0 right-0 bg-primary text-white text-xs font-black px-4 py-1.5 rounded-bl-xl z-20 tracking-wider">RECOMMEND</div>
+<div class="h-48 p-6 flex flex-col justify-center items-center border-b border-orange-100 dark:border-gray-700/50">
+<img alt="Corporate ETC Card" class="w-full max-w-[200px] shadow-lg rounded-lg mb-3 object-contain border-2 border-primary/20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWWsAbw2dpZ_jsL2Kn2vZL8xtAI8AlUetQtqEVghuPlLRZ_9i3-f9kIvjC3U261W6Kb32Av_jYA4Qp11D8H678F3eNUVqHhkbjT4KgGo8tbsgU0IRut5S7CLsBultnmzqxAGFYm-YSF-sH_AVXgoaP0xjt3qqZiOUE5QCyYqJvwZmDKcNZXYAha7ZzAoXljCsGAmzOi8eRTWwn9bzTsjhpHN9s2dEfUGPB3X8mf_Aw2Q29bLcmJoJC4SMUrB-8kQEADCGJJWPwE4k"/>
+<h3 class="text-xl font-black text-primary">ETCコーポレートカード</h3>
+</div>
+<div class="flex flex-col">
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start border-b border-orange-100 dark:border-gray-700/50">
+<span class="md:hidden text-xs font-bold text-primary mb-1">割引制度</span>
+<p class="text-base font-bold text-primary text-center md:text-left">大口・多頻度割引<br/><span class="text-sm font-normal text-gray-600 dark:text-gray-300">（最大40％割引）</span></p>
+</div>
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start border-b border-orange-100 dark:border-gray-700/50">
+<span class="md:hidden text-xs font-bold text-primary mb-1">車両限定</span>
+<p class="text-sm font-bold text-gray-700 dark:text-gray-200 text-center md:text-left">あり<br/><span class="text-xs font-normal text-gray-500">（登録車両のみ使用可能）</span></p>
+</div>
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start border-b border-orange-100 dark:border-gray-700/50">
+<span class="md:hidden text-xs font-bold text-primary mb-1">利用明細</span>
+<p class="text-sm font-bold text-gray-700 dark:text-gray-200 text-center md:text-left">NEXCO発行の詳細明細<br/><span class="text-xs font-normal text-gray-500">（車両別管理が非常に容易）</span></p>
+</div>
+<div class="h-28 p-6 flex flex-col justify-center items-center md:items-start">
+<span class="md:hidden text-xs font-bold text-primary mb-1">おすすめ</span>
+<p class="text-base font-bold text-primary text-center md:text-left">高速道路利用が多い企業様<br/>物流・運送業・営業車保有企業</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<a class="inline-flex items-center justify-center h-14 px-12 cta-button text-white text-lg font-bold rounded-full shadow-lg transition-transform transform hover:scale-105" href="#contact">
+                            まずは無料シミュレーションを依頼する
+                            <span class="material-symbols-outlined ml-2">calculate</span>
+</a>
+</div>
+</div>
+</div>
+<div class="bg-gray-800 py-20 relative overflow-hidden">
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10"></div>
+<div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+<h2 class="text-white text-3xl font-bold mb-6">どちらのカードが最適かプロが診断します</h2>
+<p class="text-gray-300 text-lg mb-10 leading-relaxed">
+                        現在の走行ルートや利用額をヒアリングし、最も経費削減効果が高いプランを<br class="hidden md:block"/>
+                        株式会社メックの専門スタッフがご提案いたします。
+                    </p>
+<div class="flex flex-col sm:flex-row justify-center gap-4">
+<a class="inline-flex items-center justify-center h-16 px-12 bg-white hover:bg-gray-100 text-gray-900 text-xl font-bold rounded-xl transition-all shadow-xl" href="#contact">
+<span class="material-symbols-outlined mr-3 text-2xl">contact_support</span>
+                            無料で相談してみる
+                        </a>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-background-dark py-24 px-4 sm:px-6 lg:px-8" id="flow">
+<div class="max-w-[1280px] mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-gray-900 dark:text-white text-3xl font-black">導入までの流れ</h2>
+<p class="text-gray-500 mt-4 text-lg">お申し込みからカード発行まで、専任スタッフがスムーズにご案内いたします。</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+<div class="hidden md:block absolute top-12 left-0 w-full h-1 bg-gray-100 dark:bg-gray-800 z-0"></div>
+<div class="relative z-10 text-center group">
+<div class="w-24 h-24 mx-auto rounded-full bg-white dark:bg-gray-900 border-4 border-gray-100 dark:border-gray-800 flex items-center justify-center text-3xl font-black text-primary shadow-lg mb-6 group-hover:border-primary transition-colors">1</div>
+<h3 class="text-xl font-bold mb-3">お問い合わせ</h3>
+<p class="text-sm text-gray-500 leading-relaxed">お電話またはウェブフォームよりお気軽にご連絡ください。</p>
+</div>
+<div class="relative z-10 text-center group">
+<div class="w-24 h-24 mx-auto rounded-full bg-white dark:bg-gray-900 border-4 border-gray-100 dark:border-gray-800 flex items-center justify-center text-3xl font-black text-primary shadow-lg mb-6 group-hover:border-primary transition-colors">2</div>
+<h3 class="text-xl font-bold mb-3">ヒアリング・見積</h3>
+<p class="text-sm text-gray-500 leading-relaxed">現在の利用状況をお伺いし、削減シミュレーションをご提示します。</p>
+</div>
+<div class="relative z-10 text-center group">
+<div class="w-24 h-24 mx-auto rounded-full bg-white dark:bg-gray-900 border-4 border-gray-100 dark:border-gray-800 flex items-center justify-center text-3xl font-black text-primary shadow-lg mb-6 group-hover:border-primary transition-colors">3</div>
+<h3 class="text-xl font-bold mb-3">お申し込み</h3>
+<p class="text-sm text-gray-500 leading-relaxed">必要書類のご提出と審査。手続きは弊社が完全サポートします。</p>
+</div>
+<div class="relative z-10 text-center group">
+<div class="w-24 h-24 mx-auto rounded-full bg-primary flex items-center justify-center text-3xl font-black text-white shadow-xl mb-6 border-4 border-white dark:border-gray-900">4</div>
+<h3 class="text-xl font-bold mb-3">カード発行</h3>
+<p class="text-sm text-gray-500 leading-relaxed">お手元にカードが届き次第、その日から割引料金で走行可能です。</p>
+</div>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 dark:bg-gray-900 pt-24 pb-12 border-t border-gray-200 dark:border-gray-800" id="contact">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="bg-white dark:bg-gray-800 rounded-[2.5rem] shadow-2xl overflow-hidden mb-16 border border-gray-100 dark:border-gray-700">
+<div class="grid grid-cols-1 lg:grid-cols-2">
+<div class="p-10 lg:p-20 flex flex-col justify-center">
+<h2 class="text-3xl font-black text-gray-900 dark:text-white mb-6 leading-tight">経費削減のパートナーとして<br/>全力でサポートします</h2>
+<p class="text-gray-600 dark:text-gray-400 mb-10 text-lg leading-relaxed">
+                                    ETCコーポレートカードの導入に関することは何でもご相談ください。<br/>
+                                    無料の削減額診断も随時受け付けております。
+                                </p>
+<div class="flex flex-col gap-6">
+<a class="flex items-center justify-center h-20 cta-button text-white text-2xl font-bold rounded-2xl shadow-xl transition-transform transform hover:translate-y-[-4px]" href="mailto:contact@kmek.co.jp">
+<span class="material-symbols-outlined mr-4 text-3xl">mail</span>
+                                        問い合わせてみる
+                                    </a>
+<div class="flex flex-col items-center justify-center gap-1 mt-6">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-3xl">phone_in_talk</span>
+<span class="text-4xl font-black text-gray-900 dark:text-white">086-242-1234</span>
+</div>
+<span class="text-sm text-gray-500 font-bold tracking-widest mt-1">(営業時間: 平日 9:00〜17:00)</span>
+</div>
+</div>
+</div>
+<div class="bg-gray-900 p-10 lg:p-20 flex flex-col justify-center text-white" id="company">
+<div class="mb-10">
+<div class="flex items-center gap-3 mb-4">
+<div class="w-1.5 h-8 bg-primary rounded-full"></div>
+<h3 class="text-2xl font-bold tracking-tight">会社概要</h3>
+</div>
+<span class="text-gray-400 text-sm font-medium">COMPANY PROFILE</span>
+</div>
+<dl class="space-y-6">
+<div class="border-b border-gray-800 pb-4">
+<dt class="text-primary font-bold text-xs mb-1 uppercase tracking-widest">Company Name</dt>
+<dd class="text-xl font-bold">株式会社メック (MEK.co.,ltd)</dd>
+</div>
+<div class="border-b border-gray-800 pb-4">
+<dt class="text-primary font-bold text-xs mb-1 uppercase tracking-widest">Address</dt>
+<dd class="text-lg">岡山県岡山市北区...</dd>
+</div>
+<div class="border-b border-gray-800 pb-4">
+<dt class="text-primary font-bold text-xs mb-1 uppercase tracking-widest">Business</dt>
+<dd class="text-lg">ETCカード事業、ガソリンカード事業、他</dd>
+</div>
+</dl>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-center justify-between pt-12 border-t border-gray-200 dark:border-gray-800">
+<div class="flex items-center gap-3 mb-6 md:mb-0">
+<span class="material-symbols-outlined text-primary text-3xl">commute</span>
+<div class="flex flex-col">
+<span class="font-black text-gray-900 dark:text-white text-lg leading-none">株式会社メック</span>
+<span class="text-[10px] text-gray-400 font-bold uppercase tracking-[0.2em]">MEK.co.,ltd</span>
+</div>
+</div>
+<p class="text-xs text-gray-400 font-medium">
+                            © MEK.co.,ltd All Rights Reserved.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+</body></html>
